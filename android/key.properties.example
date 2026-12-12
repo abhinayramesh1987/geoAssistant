@@ -1,0 +1,4 @@
+storePassword=choose-a-long-password
+keyPassword=choose-a-long-password
+keyAlias=upload
+storeFile=../upload-keystore.jks
